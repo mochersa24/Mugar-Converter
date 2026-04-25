@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mugar Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="splash-screen" class="splash-screen">
+        <div class="splash-content">
+            <img src="Logo.png" alt="Logo" class="splash-logo">
+            <h1 class="splash-title">Selamat Datang di<br>Mugar Converter</h1>
+            <p class="splash-subtitle">Analisis & Konversi Mata Uang ke Emas</p>
+            
+            <button id="start-btn" class="start-btn">
+                Mulai Sekarang
+                <svg viewBox="0 0 24 24">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <div id="main-content">
+        <div class="container">   
+            
+            <header class="main-container">
+                <div class="logo">
+                    <img src="Logo.png" alt="Logo Mugar Converter" class="logo-image">
+                    <div class="text-logo">
+                        <img src="Mugar Converter.png" alt="Mugar Converter" class="text-image">
+                        <p class="subtitle">Analisis & Konversi Mata Uang ke Emas</p>
+                    </div>
+                </div>
+
+                <div class="mode">
+                    <img src="Matahari.png" alt="Ikon Matahari" class="icon">
+                    <label class="switch">
+                        <input type="checkbox" id="themeCheckbox">
+                        <span class="geser"></span>
+                    </label>
+                    <img src="Bulan.png" alt="Ikon Bulan" class="icon">
+                </div>
+            </header>
+
+            <div class="kolom-dashboard">
+                <div class="kolom">
+                    <div class="kolom-header"><img src="Insight.png" alt="" class="card-icon"><span class="badge">+12.5%</span></div>
+                    <div class="kolom-body"><p class="kolom-title">Harga Emas/Oz</p><h2 class="kolom-value">$4.705</h2></div>
+                </div>
+                <div class="kolom">
+                    <div class="kolom-header"><img src="Panah.png" alt="" class="card-icon"><span class="badge">Aktif</span></div>
+                    <div class="kolom-body"><p class="kolom-title">Mata Uang</p><h2 class="kolom-value">9</h2></div>
+                </div>
+                <div class="kolom">
+                    <div class="kolom-header"><img src="Kalkulator.png" alt="" class="card-icon"><span class="badge">Standar</span></div>
+                    <div class="kolom-body"><p class="kolom-title">Gram/Oz</p><h2 class="kolom-value">31.10</h2></div>
+                </div>
+                <div class="kolom">
+                    <div class="kolom-header"><img src="bintang.png" alt="" class="card-icon"><span class="badge">Real-time</span></div>
+                    <div class="kolom-body"><p class="kolom-title">Update</p><h2 class="kolom-value">Live</h2></div>
+                </div>
+            </div>
+
+            <div class="tab-container">
+                <button class="tab-button active">
+                    <img src="Kalk.png" alt="" class="tab-icon">
+                    <span class="tab-text">Konverter</span>
+                </button>
+                <button class="tab-button">
+                    <img src="pie chart.png" alt="" class="tab-icon">
+                    <span class="tab-text">Perbandingan</span>
+                </button>
+                <button class="tab-button">
+                    <img src="chart.png" alt="" class="tab-icon">
+                    <span class="tab-text">Tren</span>
+                </button>
+            </div>
+
+            <div class="converter-box">
+                <div class="input-row">
+                    <div class="input-group">
+                        <div class="input-label">
+                            <img src="Insight.png" alt="Jumlah" class="label-icon">
+                            <span>Jumlah Input</span>
+                        </div>
+                        <input type="text" class="custom-input" value="10000">
+                    </div>
+
+                    <div class="input-group">
+                        <div class="input-label">
+                            <img src="Panah.png" alt="Mata Uang" class="label-icon">
+                            <span>Mata Uang</span>
+                        </div>
+                        <div class="custom-select">
+                            <div class="select-trigger">
+                                <div class="currency-display">
+                                    <span class="flag-text">US</span>
+                                    <span class="currency-code">USD</span>
+                                    <span class="currency-name">- US Dollar</span>
+                                </div>
+                                <img src="down.png" alt="Pilih" class="arrow-down-icon">
+                            </div>
+
+                            <div class="select-options">
+                                <div class="option selected">
+                                    <div class="currency-display">
+                                        <span class="flag-text">US</span>
+                                        <span class="currency-code">USD</span>
+                                        <span class="currency-name">- US Dollar</span>
+                                    </div>
+                                    <span class="check-icon">✓</span>
+                                </div>
+                                <div class="option">
+                                    <div class="currency-display">
+                                        <span class="flag-text">ID</span>
+                                        <span class="currency-code">IDR</span>
+                                        <span class="currency-name">- Indonesian Rupiah</span>
+                                    </div>
+                                </div>
+                                <div class="option">
+                                    <div class="currency-display">
+                                        <span class="flag-text">EU</span>
+                                        <span class="currency-code">EUR</span>
+                                        <span class="currency-name">- Euro</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <div class="info-icon-circle">i</div>
+                    <div class="info-text">
+                        <h4>Informasi Real-time</h4>
+                        <p>1 Troy Oz = $4.705 | 1 Troy Oz = 31,1035 gram</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="results-section">
+                <div class="results-header">
+                    <div class="results-title">
+                        <div class="title-bar"></div>
+                        <h2>Hasil Konversi</h2>
+                    </div>
+                    <button class="deret-btn">5 Deret</button>
+                </div>
+
+                <div class="result-cards-container">
+                    <div class="result-card">
+                        <div class="card-top-bar"><div class="card-top-fill" style="width: 100%;"></div></div>
+                        <div class="card-badge">100% dari Total</div>
+                        <div class="card-content">
+                            <div class="col-input"><span class="col-label">Jumlah Input</span><span class="col-value-main">$10.000,00</span><span class="col-sub">≈ $10.000,00</span></div>
+                            <div class="col-icon"><img src="Panah.png" alt="Tukar" class="exchange-icon"></div>
+                            <div class="col-oz"><span class="col-label">Troy Ounce</span><span class="col-value-orange">2,1254 oz</span><div class="progress-container"><div class="progress-fill" style="width: 100%;"></div></div></div>
+                            <div class="col-gram"><span class="col-label">Gram Emas</span><span class="col-value-orange">66,11 g</span><span class="col-sub">Setara berat</span></div>
+                        </div>
+                        <div class="card-extra-details">
+                            <div class="detail-col"><span class="col-label">Harga per Gram</span><span class="detail-value-text">$151,27</span></div>
+                            <div class="detail-col"><span class="col-label">Kurs Saat Ini</span><span class="detail-value-text">1 USD = $1,0000</span></div>
+                        </div>
+                        <div class="card-footer"><img src="down.png" alt="Buka detail" class="arrow-down-light"></div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="card-top-bar"><div class="card-top-fill" style="width: 75%;"></div></div>
+                        <div class="card-badge">75% dari Total</div>
+                        <div class="card-content">
+                            <div class="col-input"><span class="col-label">Jumlah Input</span><span class="col-value-main">$7.500,00</span><span class="col-sub">≈ $7.500,00</span></div>
+                            <div class="col-icon"><img src="Panah.png" alt="Tukar" class="exchange-icon"></div>
+                            <div class="col-oz"><span class="col-label">Troy Ounce</span><span class="col-value-orange">1,5940 oz</span><div class="progress-container"><div class="progress-fill" style="width: 75%;"></div></div></div>
+                            <div class="col-gram"><span class="col-label">Gram Emas</span><span class="col-value-orange">49,58 g</span><span class="col-sub">Setara berat</span></div>
+                        </div>
+                        <div class="card-extra-details">
+                            <div class="detail-col"><span class="col-label">Harga per Gram</span><span class="detail-value-text">$151,27</span></div>
+                            <div class="detail-col"><span class="col-label">Kurs Saat Ini</span><span class="detail-value-text">1 USD = $1,0000</span></div>
+                        </div>
+                        <div class="card-footer"><img src="down.png" alt="Buka detail" class="arrow-down-light"></div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="card-top-bar"><div class="card-top-fill" style="width: 50%;"></div></div>
+                        <div class="card-badge">50% dari Total</div>
+                        <div class="card-content">
+                            <div class="col-input"><span class="col-label">Jumlah Input</span><span class="col-value-main">$5.000,00</span><span class="col-sub">≈ $5.000,00</span></div>
+                            <div class="col-icon"><img src="Panah.png" alt="Tukar" class="exchange-icon"></div>
+                            <div class="col-oz"><span class="col-label">Troy Ounce</span><span class="col-value-orange">1,0627 oz</span><div class="progress-container"><div class="progress-fill" style="width: 50%;"></div></div></div>
+                            <div class="col-gram"><span class="col-label">Gram Emas</span><span class="col-value-orange">33,05 g</span><span class="col-sub">Setara berat</span></div>
+                        </div>
+                        <div class="card-extra-details">
+                            <div class="detail-col"><span class="col-label">Harga per Gram</span><span class="detail-value-text">$151,27</span></div>
+                            <div class="detail-col"><span class="col-label">Kurs Saat Ini</span><span class="detail-value-text">1 USD = $1,0000</span></div>
+                        </div>
+                        <div class="card-footer"><img src="down.png" alt="Buka detail" class="arrow-down-light"></div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="card-top-bar"><div class="card-top-fill" style="width: 25%;"></div></div>
+                        <div class="card-badge">25% dari Total</div>
+                        <div class="card-content">
+                            <div class="col-input"><span class="col-label">Jumlah Input</span><span class="col-value-main">$2.500,00</span><span class="col-sub">≈ $2.500,00</span></div>
+                            <div class="col-icon"><img src="Panah.png" alt="Tukar" class="exchange-icon"></div>
+                            <div class="col-oz"><span class="col-label">Troy Ounce</span><span class="col-value-orange">0,5313 oz</span><div class="progress-container"><div class="progress-fill" style="width: 25%;"></div></div></div>
+                            <div class="col-gram"><span class="col-label">Gram Emas</span><span class="col-value-orange">16,53 g</span><span class="col-sub">Setara berat</span></div>
+                        </div>
+                        <div class="card-extra-details">
+                            <div class="detail-col"><span class="col-label">Harga per Gram</span><span class="detail-value-text">$151,27</span></div>
+                            <div class="detail-col"><span class="col-label">Kurs Saat Ini</span><span class="detail-value-text">1 USD = $1,0000</span></div>
+                        </div>
+                        <div class="card-footer"><img src="down.png" alt="Buka detail" class="arrow-down-light"></div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="card-top-bar"><div class="card-top-fill" style="width: 10%;"></div></div>
+                        <div class="card-badge">10% dari Total</div>
+                        <div class="card-content">
+                            <div class="col-input"><span class="col-label">Jumlah Input</span><span class="col-value-main">$1.000,00</span><span class="col-sub">≈ $1.000,00</span></div>
+                            <div class="col-icon"><img src="Panah.png" alt="Tukar" class="exchange-icon"></div>
+                            <div class="col-oz"><span class="col-label">Troy Ounce</span><span class="col-value-orange">0,2125 oz</span><div class="progress-container"><div class="progress-fill" style="width: 10%;"></div></div></div>
+                            <div class="col-gram"><span class="col-label">Gram Emas</span><span class="col-value-orange">6,61 g</span><span class="col-sub">Setara berat</span></div>
+                        </div>
+                        <div class="card-extra-details">
+                            <div class="detail-col"><span class="col-label">Harga per Gram</span><span class="detail-value-text">$151,27</span></div>
+                            <div class="detail-col"><span class="col-label">Kurs Saat Ini</span><span class="detail-value-text">1 USD = $1,0000</span></div>
+                        </div>
+                        <div class="card-footer"><img src="down.png" alt="Buka detail" class="arrow-down-light"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="perbandingan-section">
+                <div class="perbandingan-card">
+                    <h3>Distribusi Emas Berdasarkan Persentase</h3>
+
+                    <div class="distribusi-wrapper">
+                        <div class="pie-container">
+                            <div class="pie-chart">
+                                <svg viewBox="-50 -50 100 100" class="pie-chart-svg">
+                                    <path class="pie-slice" fill="#f59e0b" d="M 0 0 L 0 -50 A 50 50 0 0 1 29.39 40.45 Z" data-label="100%" data-value="153.59753086419752"></path>
+                                    <path class="pie-slice" fill="#fbbf24" d="M 0 0 L 29.39 40.45 A 50 50 0 0 1 -47.55 15.45 Z" data-label="75%" data-value="115.20"></path>
+                                    <path class="pie-slice" fill="#fcd34d" d="M 0 0 L -47.55 15.45 A 50 50 0 0 1 -29.39 -40.45 Z" data-label="50%" data-value="76.80"></path>
+                                    <path class="pie-slice" fill="#fef08a" d="M 0 0 L -29.39 -40.45 A 50 50 0 0 1 0 -50 Z" data-label="25%" data-value="38.40"></path>
+                                </svg>
+                            </div>
+
+                            <span class="pie-label label-100">100% (40%)</span>
+                            <span class="pie-label label-75">75% (30%)</span>
+                            <span class="pie-label label-50">50% (20%)</span>
+                            <span class="pie-label label-25">25% (10%)</span>
+                        </div>
+
+                        <div class="distribusi-bars"> 
+                            <div class="dist-bar-item">
+                                <div class="dist-bar-header">
+                                    <div class="dist-label-wrap"><div class="color-box" style="background-color: #f59e0b;"></div><span>100%</span></div>
+                                    <div class="dist-value-wrap">66,11 g</div>
+                                </div>
+                                <div class="dist-track"><div class="dist-fill" style="width: 100%; background-color: #f59e0b;"></div></div>
+                            </div>
+
+                            <div class="dist-bar-item">
+                                <div class="dist-bar-header">
+                                    <div class="dist-label-wrap"><div class="color-box" style="background-color: #fbbf24;"></div><span>75%</span></div>
+                                    <div class="dist-value-wrap">49,58 g</div>
+                                </div>
+                                <div class="dist-track"><div class="dist-fill" style="width: 75%; background-color: #fbbf24;"></div></div>
+                            </div>
+
+                            <div class="dist-bar-item">
+                                <div class="dist-bar-header">
+                                    <div class="dist-label-wrap"><div class="color-box" style="background-color: #fcd34d;"></div><span>50%</span></div>
+                                    <div class="dist-value-wrap">33,05 g</div>
+                                </div>
+                                <div class="dist-track"><div class="dist-fill" style="width: 50%; background-color: #fcd34d;"></div></div>
+                            </div>
+
+                            <div class="dist-bar-item">
+                                <div class="dist-bar-header">
+                                    <div class="dist-label-wrap"><div class="color-box" style="background-color: #fde047;"></div><span>25%</span></div>
+                                    <div class="dist-value-wrap">16,53 g</div>
+                                </div>
+                                <div class="dist-track"><div class="dist-fill" style="width: 25%; background-color: #fde047;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="perbandingan-card">
+                    <h3>Tabel Perbandingan Detail</h3>
+                    <div class="tabel-wrapper">
+                        <table class="tabel-perbandingan">
+                            <thead>
+                                <tr><th>%</th><th>Jumlah</th><th>USD</th><th>Oz</th><th>Gram</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td><span class="badge-tabel">100%</span></td><td>$10.000,00</td><td class="tb-usd">$10.000,00</td><td class="tb-oz">2,1254</td><td class="tb-gram">66,11</td></tr>
+                                <tr><td><span class="badge-tabel">75%</span></td><td>$7.500,00</td><td class="tb-usd">$7.500,00</td><td class="tb-oz">1,5940</td><td class="tb-gram">49,58</td></tr>
+                                <tr><td><span class="badge-tabel">50%</span></td><td>$5.000,00</td><td class="tb-usd">$5.000,00</td><td class="tb-oz">1,0627</td><td class="tb-gram">33,05</td></tr>
+                                <tr><td><span class="badge-tabel">25%</span></td><td>$2.500,00</td><td class="tb-usd">$2.500,00</td><td class="tb-oz">0,5313</td><td class="tb-gram">16,53</td></tr>
+                                <tr><td><span class="badge-tabel">10%</span></td><td>$1.000,00</td><td class="tb-usd">$1.000,00</td><td class="tb-oz">0,2125</td><td class="tb-gram">6,61</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tren-section">
+                
+                <div class="tren-card">
+                    <div class="tren-card-header">
+                        <h3>Tren Harga Emas (12 Bulan)</h3>
+                        <div class="ytd-badge">
+                            <span class="badge-green">
+                                <svg class="icon-trend-up" viewBox="0 0 24 24"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+                                +12.5%
+                            </span>
+                            <span class="badge-gray">YTD</span>
+                        </div>
+                    </div>
+
+                    <div class="chart-wrapper">
+                        <div class="y-axis">
+                            <span>2400</span><span>1800</span><span>1200</span><span>600</span><span>0</span>
+                        </div>
+                        
+                        <div class="chart-area">
+                            <svg class="chart-svg" viewBox="0 0 1100 300" preserveAspectRatio="none">
+                                <defs>
+                                    <linearGradient id="gradOrange" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.6"/>
+                                        <stop offset="100%" stop-color="#fef3c7" stop-opacity="0.05"/>
+                                    </linearGradient>
+                                </defs>
+                                <path d="M 0,57 C 50,57 50,53 100,53 C 150,53 150,38 200,38 C 250,38 250,38 300,38 C 350,38 350,57 400,57 C 450,57 450,40 500,40 C 550,40 550,40 600,40 C 650,40 650,47 700,47 C 750,47 750,45 800,45 C 850,45 850,42 900,42 C 950,42 950,27 1000,27 C 1050,27 1050,38 1100,38 L 1100,300 L 0,300 Z" fill="url(#gradOrange)" />
+                                <path d="M 0,57 C 50,57 50,53 100,53 C 150,53 150,38 200,38 C 250,38 250,38 300,38 C 350,38 350,57 400,57 C 450,57 450,40 500,40 C 550,40 550,40 600,40 C 650,40 650,47 700,47 C 750,47 750,45 800,45 C 850,45 850,42 900,42 C 950,42 950,27 1000,27 C 1050,27 1050,38 1100,38" fill="none" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" />
+                                
+                                <circle class="chart-point" cx="0" cy="57" r="6" data-month="Jan" data-price="1944.00"></circle>
+                                <circle class="chart-point" cx="100" cy="53" r="6" data-month="Feb" data-price="1976.00"></circle>
+                                <circle class="chart-point" cx="200" cy="38" r="6" data-month="Mar" data-price="2096.00"></circle>
+                                <circle class="chart-point" cx="300" cy="38" r="6" data-month="Apr" data-price="2096.00"></circle>
+                                <circle class="chart-point" cx="400" cy="57" r="6" data-month="Mei" data-price="1944.00"></circle>
+                                <circle class="chart-point" cx="500" cy="40" r="6" data-month="Jun" data-price="2080.00"></circle>
+                                <circle class="chart-point" cx="600" cy="40" r="6" data-month="Jul" data-price="2080.00"></circle>
+                                <circle class="chart-point" cx="700" cy="47" r="6" data-month="Agu" data-price="2081.5977266866194"></circle>
+                                <circle class="chart-point" cx="800" cy="45" r="6" data-month="Sep" data-price="2040.00"></circle>
+                                <circle class="chart-point" cx="900" cy="42" r="6" data-month="Okt" data-price="2064.00"></circle>
+                                <circle class="chart-point" cx="1000" cy="27" r="6" data-month="Nov" data-price="2184.00"></circle>
+                                <circle class="chart-point" cx="1100" cy="38" r="6" data-month="Des" data-price="2096.00"></circle>
+                            </svg>
+
+                            <div class="x-axis">
+                                <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>Mei</span><span>Jun</span>
+                                <span>Jul</span><span>Agu</span><span>Sep</span><span>Okt</span><span>Nov</span><span>Des</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tren-card">
+                    <div class="tren-card-header">
+                        <h3>Volume Perdagangan</h3>
+                    </div>
+
+                    <div class="chart-wrapper">
+                        <div class="y-axis">
+                            <span>8000</span><span>6000</span><span>4000</span><span>2000</span><span>0</span>
+                        </div>
+                        
+                        <div class="bar-chart-area">
+                            <div class="bar" style="height: 97.5%;" data-month="Jan" data-volume="7800.00"></div>
+                            <div class="bar" style="height: 62.5%;" data-month="Feb" data-volume="5000.00"></div>
+                            <div class="bar" style="height: 87.5%;" data-month="Mar" data-volume="7000.00"></div>
+                            <div class="bar" style="height: 98.75%;" data-month="Apr" data-volume="7900.00"></div>
+                            <div class="bar" style="height: 72.5%;" data-month="Mei" data-volume="7610.5318282275075"></div>
+                            <div class="bar" style="height: 98.75%;" data-month="Jun" data-volume="7900.00"></div>
+                            <div class="bar" style="height: 90%;" data-month="Jul" data-volume="7200.00"></div>
+                            <div class="bar" style="height: 85%;" data-month="Agu" data-volume="6800.00"></div>
+                            <div class="bar" style="height: 63.75%;" data-month="Sep" data-volume="5100.00"></div>
+                            <div class="bar" style="height: 77.5%;" data-month="Okt" data-volume="6200.00"></div>
+                            <div class="bar" style="height: 65%;" data-month="Nov" data-volume="5200.00"></div>
+                            <div class="bar" style="height: 76.25%;" data-month="Des" data-volume="6100.00"></div>
+
+                            <div class="x-axis" style="padding: 8px 10px 0 10px;">
+                                <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>Mei</span><span>Jun</span>
+                                <span>Jul</span><span>Agu</span><span>Sep</span><span>Okt</span><span>Nov</span><span>Des</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="summary-grid">
+                    <div class="summary-card">
+                        <span class="summary-title">Harga Tertinggi</span>
+                        <div class="summary-value">$4.850</div>
+                        <div class="summary-footer">
+                            <svg class="clock-icon" viewBox="0 0 24 24"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z"></path><polyline points="12 6 12 12 15 15"></polyline></svg>
+                            April 2026
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <span class="summary-title">Harga Terendah</span>
+                        <div class="summary-value">$4.100</div>
+                        <div class="summary-footer">
+                            <svg class="clock-icon" viewBox="0 0 24 24"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z"></path><polyline points="12 6 12 12 15 15"></polyline></svg>
+                            Januari 2026
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <span class="summary-title">Rata-rata</span>
+                        <div class="summary-value">$4.450</div>
+                        <div class="summary-footer">
+                            <svg class="clock-icon" viewBox="0 0 24 24"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z"></path><polyline points="12 6 12 12 15 15"></polyline></svg>
+                            12 Bulan
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+        </div>
+    </div>
+
+    <div id="chart-tooltip" class="chart-tooltip"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
